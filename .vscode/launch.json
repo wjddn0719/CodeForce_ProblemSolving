@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/jungwoo0719/Desktop/CodeForce",
+      "program": "/Users/jungwoo0719/Desktop/CodeForce/build/Debug/outDebug"
+    }
+  ]
+}
